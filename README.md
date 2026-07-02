@@ -60,22 +60,23 @@ php artisan queue:work --queue=default --tries=3
 
 > ⚠️ Change all passwords immediately after first login.
 
-| Role             | Email                       | Password         |
-|------------------|-----------------------------|------------------|
-| **Super User 1** | superuser1@sidms.local      | SuperUser@1234!  |
-| **Super User 2** | superuser2@sidms.local      | SuperUser@5678!  |
-| Exec Boss 1      | boss1@sidms.local           | Boss@1234!       |
-| Exec Boss 2      | boss2@sidms.local           | Boss@5678!       |
-| PA 1             | pa1@sidms.local             | PA@1234!         |
-| PA 2             | pa2@sidms.local             | PA@1234!         |
-| HOD Finance      | hod.finance@sidms.local     | HOD@1234!        |
-| HOD Water        | hod.water@sidms.local       | HOD@1234!        |
-| HOD Police       | hod.police@sidms.local      | HOD@1234!        |
-| HOD HR           | hod.hr@sidms.local          | HOD@1234!        |
-| HOD Housing      | hod.housing@sidms.local     | HOD@1234!        |
-| HOD ICT          | hod.ict@sidms.local         | HOD@1234!        |
-| Staff (×6)       | staff.{dept}@sidms.local    | Staff@1234!      |
-| Auditor          | auditor@sidms.local         | Auditor@1234!    |
+| Role              | Example Email               |
+|-------------------|-----------------------------|
+| **Super User 1**  | superuser1@example.com      |
+| **Super User 2**  | superuser2@example.com      |
+| Executive Boss 1  | executive1@example.com      |
+| Executive Boss 2  | executive2@example.com      |
+| Personal Assistant 1 | pa1@example.com          |
+| Personal Assistant 2 | pa2@example.com          |
+| HOD Finance       | finance@example.com         |
+| HOD Water         | water@example.com           |
+| HOD Police        | police@example.com          |
+| HOD HR            | hr@example.com              |
+| HOD Housing       | housing@example.com         |
+| HOD ICT           | ict@example.com             |
+| Staff             | staff@example.com           |
+| Auditor           | auditor@example.com         |
+
 
 ---
 
